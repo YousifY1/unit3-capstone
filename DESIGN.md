@@ -1,6 +1,7 @@
 # Design explanation
 
 **Why is this topic personal or humorous to you?**
+I like video games and the Halo games are fun.
 
 **What does each class represent and why does the primary class contain an object of the second class?**
 
