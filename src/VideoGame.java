@@ -29,24 +29,32 @@ public class VideoGame {
       
   }
   public String getVideoGameTitle() {
-      return videoGameTitle;
-      
+      return videoGameTitle; 
   }
   public void setVideoGameTitle(String videoGameTitle) {
       this.videoGameTitle = videoGameTitle;
-  
   }
   public boolean isPlayable() {
-      return playable;
-      
+      return playable;  
   }
-  public void setPlayable(boolean isPlayable) {
-      this.isPlayable = isPlayable;
-  
+  public void setPlayable(boolean playable) {
+      this.playable = playable;
   }
   public double getRating() {
-      return getRating;
-      
+      return getRating;    
   }
-      
-      
+  public void setRating(double rating) {
+      this.rating = rating; 
+  }
+  public static int npcs() {
+      return npcs;  
+  }
+  public void setNpcs(int npcs) {
+      this.npcs = npcs; 
+  }
+  public getHero() {
+      return hero;   
+  }
+  public void setHero(Hero hero) {
+      this.hero = hero;
+  }
