@@ -10,7 +10,7 @@ public class VideoGame {
    // constructors
    public VideoGame() {
       videoGameTitle = "Halo Infinite";  
-      playable = True;
+      playable = true;
       rating = 9.5;
       npcs = 20000;
       hero = new Hero();
@@ -23,7 +23,7 @@ public class VideoGame {
       this.playable = playable;
       this.rating = rating;
       this.npcs = npcs;
-      this.Hero = hero;
+      this.hero = hero;
       
       numberOfNpcs++;
       
@@ -41,20 +41,21 @@ public class VideoGame {
       this.playable = playable;
   }
   public double getRating() {
-      return getRating;    
+      return rating;    
   }
   public void setRating(double rating) {
       this.rating = rating; 
   }
-  public static int npcs() {
+  public static int getNpcs() {
       return npcs;  
   }
   public void setNpcs(int npcs) {
       this.npcs = npcs; 
   }
-  public getHero() {
+  public Hero getHero() {
       return hero;   
   }
   public void setHero(Hero hero) {
       this.hero = hero;
   }
+}
