@@ -3,7 +3,7 @@ public class VideoGame {
    private String videoGameTitle;
    private boolean playable;
    private double rating;
-   private int npcs;
+   private static int npcs;
    private Hero hero;
    public static int numberOfNpcs = 0;
    
